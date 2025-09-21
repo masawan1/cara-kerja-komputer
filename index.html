@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografis: Membedah Cara Kerja Komputer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold mb-2">Membedah Cara Kerja Komputer</h1>
+            <p class="text-lg md:text-xl text-gray-600">Visualisasi Konsep Dasar Informatika untuk SMK Kelas X</p>
+        </header>
+
+        <main class="space-y-12">
+            
+            <section id="arsitektur" class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-6">
+                <h2 class="text-3xl font-bold text-center mb-4">1. Cetak Biru Komputer: Arsitektur Von Neumann</h2>
+                <p class="text-center text-gray-600 max-w-3xl mx-auto mb-8">Semua komputer modern, dari laptop hingga smartphone, dibangun di atas fondasi yang sama yaitu Arsitektur Von Neumann. Model ini secara cerdas membagi komputer menjadi tiga komponen utama yang bekerja sama secara harmonis.</p>
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-6 items-center text-center">
+                    <div class="md:col-span-2 flex flex-col items-center space-y-4">
+                        <div class="w-full bg-blue-100 rounded-lg shadow p-4">
+                            <h3 class="font-bold text-lg">Perangkat Input</h3>
+                            <p class="text-sm">Memberi perintah pada komputer. (Contoh: Keyboard, Mouse)</p>
+                        </div>
+                        <div class="w-full bg-blue-100 rounded-lg shadow p-4">
+                            <h3 class="font-bold text-lg">Perangkat Output</h3>
+                            <p class="text-sm">Menampilkan hasil kerja komputer. (Contoh: Monitor, Printer)</p>
+                        </div>
+                    </div>
+                    <div class="hidden md:flex justify-center items-center text-3xl font-bold text-gray-500">↔</div>
+                    <div class="flex md:hidden justify-center items-center text-3xl font-bold rotate-90 text-gray-500">↔</div>
+                    <div class="md:col-span-2 flex flex-col items-center space-y-4">
+                        <div class="w-full bg-green-100 rounded-lg shadow p-4">
+                            <h3 class="font-bold text-lg">Unit Pemrosesan Pusat (CPU)</h3>
+                            <p class="text-sm">"Otak" yang mengeksekusi semua instruksi dan perhitungan.</p>
+                        </div>
+                        <div class="w-full bg-yellow-100 rounded-lg shadow p-4">
+                            <h3 class="font-bold text-lg">Memori (RAM)</h3>
+                            <p class="text-sm">Penyimpanan sementara untuk data & program yang aktif.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="ipo" class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-6">
+                <h2 class="text-3xl font-bold text-center mb-4">2. Alur Kerja Inti: Siklus Input-Process-Output (IPO)</h2>
+                <p class="text-center text-gray-600 max-w-3xl mx-auto mb-8">Setiap tindakan yang dilakukan komputer, sekecil apa pun, mengikuti siklus tiga langkah yang fundamental. Memahami alur ini adalah kunci untuk mengerti bagaimana data diubah menjadi informasi yang berguna.</p>
+                <div class="flex flex-col md:flex-row justify-around items-center space-y-4 md:space-y-0 md:space-x-4">
+                    <div class="text-center p-6 bg-blue-100 rounded-lg shadow-md w-full md:w-1/4">
+                        <h3 class="text-2xl font-bold mb-2">INPUT</h3>
+                        <p class="text-sm">Data mentah atau perintah dimasukkan ke sistem. Contoh: Mengetik di keyboard.</p>
+                    </div>
+                    <div class="text-3xl font-bold text-gray-500 transform md:rotate-0 rotate-90">→</div>
+                    <div class="text-center p-6 bg-green-100 rounded-lg shadow-md w-full md:w-1/4">
+                        <h3 class="text-2xl font-bold mb-2">PROCESS</h3>
+                        <p class="text-sm">CPU mengambil data dan menjalankan instruksi untuk mengolahnya.</p>
+                    </div>
+                    <div class="text-3xl font-bold text-gray-500 transform md:rotate-0 rotate-90">→</div>
+                    <div class="text-center p-6 bg-yellow-100 rounded-lg shadow-md w-full md:w-1/4">
+                        <h3 class="text-2xl font-bold mb-2">OUTPUT</h3>
+                        <p class="text-sm">Hasil olahan data ditampilkan sebagai informasi. Contoh: Teks muncul di layar.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="os" class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-6">
+                <h2 class="text-3xl font-bold text-center mb-4">3. Sang Konduktor: Peran Sistem Operasi (OS)</h2>
+                <p class="text-center text-gray-600 max-w-3xl mx-auto mb-8">Sistem Operasi adalah manajer utama yang memastikan semua komponen, baik hardware maupun software, dapat bekerja sama. Tanpa OS, komputer hanyalah kumpulan komponen elektronik yang tidak berguna.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-xl font-bold text-center mb-4 text-gray-700">Empat Tugas Utama OS</h3>
+                        <div class="chart-container">
+                            <canvas id="osFunctionsChart"></canvas>
+                        </div>
+                        <p class="text-center text-sm mt-4 text-gray-600">Setiap fungsi ini krusial untuk memastikan komputer berjalan dengan efisien dan mudah digunakan.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-center mb-4 text-gray-700">Dominasi Pasar Sistem Operasi Global (Desktop)</h3>
+                         <div class="chart-container">
+                            <canvas id="osMarketShareChart"></canvas>
+                        </div>
+                        <p class="text-center text-sm mt-4 text-gray-600">Data estimasi menunjukkan dominasi beberapa pemain utama di pasar sistem operasi desktop.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="penerapan" class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center mb-4">4. Konsep dalam Aksi: Penerapan Sehari-hari</h2>
+                 <p class="text-center text-gray-600 max-w-3xl mx-auto mb-8">Teori ini bukan hanya ada di buku teks. Siklus IPO dan peran OS terjadi setiap detik pada perangkat yang kita gunakan setiap hari.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-blue-50 rounded-lg shadow-md p-6">
+                        <h3 class="text-2xl font-bold mb-4 text-center text-blue-800">Kasus: Smartphone</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start"><span class="font-bold text-lg mr-3 text-blue-800">Input:</span><span>Kamu menyentuh ikon aplikasi di layar.</span></li>
+                            <li class="flex items-start"><span class="font-bold text-lg mr-3 text-blue-800">Process:</span><span>OS memproses sentuhan, memerintahkan CPU untuk memuat dan menjalankan aplikasi dari penyimpanan ke RAM.</span></li>
+                            <li class="flex items-start"><span class="font-bold text-lg mr-3 text-blue-800">Output:</span><span>Aplikasi terbuka dan antarmukanya ditampilkan di layar.</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-green-50 rounded-lg shadow-md p-6">
+                        <h3 class="text-2xl font-bold mb-4 text-center text-green-800">Kasus: Mesin ATM</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start"><span class="font-bold text-lg mr-3 text-green-800">Input:</span><span>Kamu memasukkan kartu, mengetik PIN, dan memilih jumlah penarikan.</span></li>
+                            <li class="flex items-start"><span class="font-bold text-lg mr-3 text-green-800">Process:</span><span>Mesin memverifikasi data ke server bank dan memproses transaksi.</span></li>
+                            <li class="flex items-start"><span class="font-bold text-lg mr-3 text-green-800">Output:</span><span>Uang tunai dikeluarkan dan struk transaksi dicetak.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <div class="text-center mt-8">
+            <a href="https://masawan1.github.io/dashboardinformatika/" class="inline-block bg-blue-500 text-white font-bold py-3 px-6 rounded-full shadow-lg hover:bg-blue-600 transition-colors duration-300">Kembali ke Dashboard</a>
+        </div>
+        <footer class="text-center mt-12 text-gray-500 text-sm">
+            <p>Infografis ini dibuat untuk tujuan pendidikan berdasarkan materi Informatika SMK Kelas X.</p>
+        </footer>
+    </div>
+    <script>
+        const tooltipTitleCallback = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                              return label.join(' ');
+                            } else {
+                              return label;
+                            }
+                        }
+                    }
+                }
+            }
+        };
+        const osFunctionsCtx = document.getElementById('osFunctionsChart').getContext('2d');
+        const osFunctionsLabels = [
+            'Manajemen Sumber Daya',
+            'Manajemen Proses',
+            'Manajemen Berkas',
+            'Antarmuka Pengguna'
+        ].map(label => {
+            if (label.length > 16) {
+                const words = label.split(' ');
+                let lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + ' ' + word).trim().length > 16) {
+                        lines.push(currentLine);
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                }
+                if (currentLine.length > 0) {
+                    lines.push(currentLine);
+                }
+                return lines;
+            }
+            return label;
+        });
+        new Chart(osFunctionsCtx, {
+            type: 'doughnut',
+            data: {
+                labels: osFunctionsLabels,
+                datasets: [{
+                    label: 'Tugas Utama OS',
+                    data: [30, 25, 25, 20],
+                    backgroundColor: ['#4299e1', '#667eea', '#9f7aea', '#d53f8c'],
+                    borderColor: '#fff',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    datalabels: {
+                        color: '#fff',
+                        formatter: (value) => {
+                            return value + '%';
+                        }
+                    },
+                    ...tooltipTitleCallback.plugins,
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+        const osMarketShareCtx = document.getElementById('osMarketShareChart').getContext('2d');
+        new Chart(osMarketShareCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Windows', 'macOS', 'Linux', 'Lainnya'],
+                datasets: [{
+                    label: 'Pangsa Pasar Global (%)',
+                    data: [73.5, 15.8, 4.1, 6.6],
+                    backgroundColor: ['#4299e1', '#667eea', '#9f7aea', '#d53f8c'],
+                    borderColor: ['#4299e1', '#667eea', '#9f7aea', '#d53f8c'],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true
+                    }
+                },
+                plugins: {
+                     ...tooltipTitleCallback.plugins,
+                     legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
